@@ -7,6 +7,8 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-run.shots%2Fshots-0F969C)](https://registry.modelcontextprotocol.io/v0.1/servers?search=run.shots%2Fshots)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hitslop-shots-805f77b1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hitslop-shots-805f77b1)
+
 Shots is a hosted MCP server and plugin that lets Codex, Claude Code, Cursor, OpenCode, VS Code, Windsurf, Devin, Zed, Gemini CLI, Amp, and other coding agents ship App Store screenshots in minutes from inside the app repo. It reads project context, uses App Store research, and generates screenshots, app icons, localization, and ASO listing copy.
 
 **Start free: 3 free screenshots, no card required — [shots.run](https://shots.run)**
